@@ -2,7 +2,7 @@
 
 The book contains 313 labs from [Apex](https://github.com/penpalabs/apex) by Manish Khadka (MIT License), fitted to the reader and placed in the chapters that explain them. Each one lets you step through a mechanism, change something and see what follows: a handshake, a cache, a scheduler, an attack and its defence.
 
-They run offline like everything else in the book. The source is in [packages/apex](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/packages/apex), the placement in [data/placements.json](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/data/placements.json), and `python3 tools/apex_labs.py` checks that every lab has a place.
+They run offline like everything else in the book. The source is in [packages/apex](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/packages/apex), the placement in [data/placements.json](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/6ecac822ab1c4b9a82679431327a9f14136f4a60/data/placements.json), and `python3 tools/apex_labs.py` checks that every lab has a place.
 
 ## Computers and the Command Line
 

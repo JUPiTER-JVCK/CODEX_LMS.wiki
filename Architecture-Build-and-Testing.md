@@ -13,7 +13,7 @@
 | `apple/` | SwiftUI reader and the CodexCore library. |
 | `test/`, `tools/` | Integration tests, generators, and packaging. |
 
-Sources of material from other projects and their licenses are listed in [NOTICE.md](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/NOTICE.md).
+Sources of material from other projects and their licenses are listed in [NOTICE.md](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/6ecac822ab1c4b9a82679431327a9f14136f4a60/NOTICE.md).
 
 ## Build from a checkout
 
@@ -60,7 +60,7 @@ python3 test/sources.py
 
 ## GitHub Actions
 
-The [CI workflow](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/.github/workflows/ci.yml) is the source for exact commands.
+The [CI workflow](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/6ecac822ab1c4b9a82679431327a9f14136f4a60/.github/workflows/ci.yml) is the source for exact commands.
 
 | Job | What it checks or makes |
 | --- | --- |
@@ -94,7 +94,7 @@ The version is the number of the CI run with a dot between the digits, so run 14
 
 Every run on `main` that passes becomes a prerelease with that number and the files CI has tested. To make it a release, open it on the [Releases page](https://github.com/JUPiTER-JVCK/CODEX_LMS/releases), choose **Edit**, clear **Set as a pre-release**, tick **Set as the latest release**, and update it. Nothing is built again.
 
-The [second workflow](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/.github/workflows/release-mac.yml) builds the files for a release that you publish by hand under a tag of your own.
+The [second workflow](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/6ecac822ab1c4b9a82679431327a9f14136f4a60/.github/workflows/release-mac.yml) builds the files for a release that you publish by hand under a tag of your own.
 
 ## The GitHub Wiki
 

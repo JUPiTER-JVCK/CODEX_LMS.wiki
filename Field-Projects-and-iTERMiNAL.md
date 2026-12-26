@@ -18,4 +18,4 @@ The part Field Projects (iTERMiNAL) starts with Field Projects: How They Work (`
 | P12 | `#itp-phone` | Findings from a message database, with their limits |
 | P13 | `#itp-slow` | Six diagnoses with measurements |
 
-Web Studio comes in two chapters: Requests (`#httpclient`), then Extract, Site Explorer and Host Lookup (`#httpclient-explore`). Start with the in-book fixtures. The [reference notes](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/docs/itp-facts.md) document how the version pin and feature descriptions were checked.
+Web Studio comes in two chapters: Requests (`#httpclient`), then Extract, Site Explorer and Host Lookup (`#httpclient-explore`). Start with the in-book fixtures. The [reference notes](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/6ecac822ab1c4b9a82679431327a9f14136f4a60/docs/itp-facts.md) document how the version pin and feature descriptions were checked.

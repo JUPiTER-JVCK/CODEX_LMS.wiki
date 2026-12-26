@@ -7,20 +7,20 @@ The part Build Projects and Capstones begins with Projects: Find Yours (`#pr-map
 
 | Project | Route | Code and tests |
 | --- | --- | --- |
-| B01: A Backup You Have Tested | `#pr-backup` | [labs/projects/backup](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/backup) |
-| B02: A Game in the Browser | `#pr-game` | [labs/projects/game](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/game) |
-| B03: A DNS Server That Says No | `#pr-dns` | [labs/projects/dns](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/dns) |
-| B04: A Search Engine for Your Notes | `#pr-search` | [labs/projects/search](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/search) |
-| B05: One Question, Real Data | `#pr-climate` | [labs/projects/climate](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/climate) |
-| B06: A Database That Survives the Plug | `#pr-kv` | [labs/projects/kv](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/kv) |
-| B07: Teach a Page to Read Digits | `#pr-digits` | [labs/projects/digits](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/digits) |
-| B08: An Assistant on a Leash | `#pr-agent` | [labs/projects/agent](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/agent) |
-| B09: Watch Your Own Systems | `#pr-watch` | [labs/projects/watch](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/watch) |
-| B10: Two Services That Trust Nobody | `#pr-ca` | [labs/projects/ca](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/ca) |
-| B11: A Detective’s Desk | `#pr-siem` | [labs/projects/siem](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/siem) |
-| B12: Draw a File | `#pr-poster` | [labs/projects/poster](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/poster) |
-| B13: Chat from Scratch | `#pr-chat` | [labs/projects/chat](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/chat) |
-| B14: Ship It | `#pr-ship` | [labs/projects/ship](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/labs/projects/ship) |
+| B01: A Backup You Have Tested | `#pr-backup` | [labs/projects/backup](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/backup) |
+| B02: A Game in the Browser | `#pr-game` | [labs/projects/game](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/game) |
+| B03: A DNS Server That Says No | `#pr-dns` | [labs/projects/dns](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/dns) |
+| B04: A Search Engine for Your Notes | `#pr-search` | [labs/projects/search](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/search) |
+| B05: One Question, Real Data | `#pr-climate` | [labs/projects/climate](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/climate) |
+| B06: A Database That Survives the Plug | `#pr-kv` | [labs/projects/kv](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/kv) |
+| B07: Teach a Page to Read Digits | `#pr-digits` | [labs/projects/digits](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/digits) |
+| B08: An Assistant on a Leash | `#pr-agent` | [labs/projects/agent](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/agent) |
+| B09: Watch Your Own Systems | `#pr-watch` | [labs/projects/watch](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/watch) |
+| B10: Two Services That Trust Nobody | `#pr-ca` | [labs/projects/ca](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/ca) |
+| B11: A Detective’s Desk | `#pr-siem` | [labs/projects/siem](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/siem) |
+| B12: Draw a File | `#pr-poster` | [labs/projects/poster](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/poster) |
+| B13: Chat from Scratch | `#pr-chat` | [labs/projects/chat](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/chat) |
+| B14: Ship It | `#pr-ship` | [labs/projects/ship](https://github.com/JUPiTER-JVCK/CODEX_LMS/tree/6ecac822ab1c4b9a82679431327a9f14136f4a60/labs/projects/ship) |
 
 ## Run the tests
 

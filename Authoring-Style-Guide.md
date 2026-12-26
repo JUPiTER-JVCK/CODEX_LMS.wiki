@@ -2,7 +2,7 @@
 
 Write for a reader who is trying the idea for the first time. State what they will observe, give them a short example, and ask them to explain the result. Keep chapter IDs and exercise keys stable for bookmarks and saved progress.
 
-Use the helpers in [chapters/lib.py](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/chapters/lib.py) to write chapter blocks. Give headings stable anchors, use the existing callout conventions, and add outputs that readers can compare with their own. Keep runnable in-browser Python examples within the standard library. Put examples that need additional packages in clearly labeled local instructions.
+Use the helpers in [chapters/lib.py](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/6ecac822ab1c4b9a82679431327a9f14136f4a60/chapters/lib.py) to write chapter blocks. Give headings stable anchors, use the existing callout conventions, and add outputs that readers can compare with their own. Keep runnable in-browser Python examples within the standard library. Put examples that need additional packages in clearly labeled local instructions.
 
 ## Shape of a chapter
 
@@ -25,7 +25,7 @@ State versions and dates for anything that ages, such as a program, a price, a l
 
 ## Helpers for the newer parts
 
-[chapters/more.py](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/chapters/more.py) adds these to the helpers of `lib.py`. Import it with `from more import *`.
+[chapters/more.py](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/6ecac822ab1c4b9a82679431327a9f14136f4a60/chapters/more.py) adds these to the helpers of `lib.py`. Import it with `from more import *`.
 
 | Helper | Use |
 | --- | --- |
@@ -35,7 +35,7 @@ State versions and dates for anything that ages, such as a program, a price, a l
 | `POSTER(id, note)` | A figure by Ange Albertini, with the credit that its license asks for. |
 | `EXPECT(…)` | The short table that closes a long section: what the reader may see, and what it means. |
 
-[chapters/buildkit.py](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/chapters/buildkit.py) is for the build projects. The files of a project live in `labs/projects/NAME/`, where `test/projects.py` runs them. The chapter shows them with `SRC`, offers them for saving with `KIT`, and plays web projects in the page with `PLAY`, so text and code cannot drift apart. [chapters/itp.py](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/c9c3bf9c544e7c6a22ee15cc6d380ad74703a05c/chapters/itp.py) does the same for the Field Projects, whose files come from `tools/make_itp_samples.py`.
+[chapters/buildkit.py](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/6ecac822ab1c4b9a82679431327a9f14136f4a60/chapters/buildkit.py) is for the build projects. The files of a project live in `labs/projects/NAME/`, where `test/projects.py` runs them. The chapter shows them with `SRC`, offers them for saving with `KIT`, and plays web projects in the page with `PLAY`, so text and code cannot drift apart. [chapters/itp.py](https://github.com/JUPiTER-JVCK/CODEX_LMS/blob/6ecac822ab1c4b9a82679431327a9f14136f4a60/chapters/itp.py) does the same for the Field Projects, whose files come from `tools/make_itp_samples.py`.
 
 ## Diagrams and widgets
 
